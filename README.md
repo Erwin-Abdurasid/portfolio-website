@@ -8,7 +8,7 @@
 
 ![year](https://img.shields.io/badge/year-2025-blue) ![developer-level](https://img.shields.io/badge/developer--level-mid--level-green)
 
-![year](https://img.shields.io/badge/year-2025-blue) ![developer-level](https://img.shields.io/badge/developer--level-senior--level-red)
+![year](https://img.shields.io/badge/year-2026-blue) ![developer-level](https://img.shields.io/badge/developer--level-senior--level-red)
 
 ---
 
